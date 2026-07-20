@@ -1,14 +1,3 @@
----
-type: Readme
-title: Workspace Framework Template
-description: Generic, reusable scaffold for a personal companion + memory keeper Kiro workspace following OKF v0.1.
-tags: [framework-template, workspace-scaffold, steering, memory-system, skills, bootstrap, okf]
-timestamp: {{DATE}}T00:00:00Z
-status: active
-created: {{DATE}}
-project: zeus-framework-template
----
-
 # Workspace Framework Template
 
 ## Purpose
