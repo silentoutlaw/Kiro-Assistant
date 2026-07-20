@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "name": "Memory Check Reminder",
+  "description": "After every agent response, reminds the agent to check whether any new information from the conversation should be persisted to memory -- preferences, decisions, project details, workflow patterns, or anything the user explicitly asked to remember.",
+  "version": "1",
+  "when": {
+    "type": "agentStop"
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Review what just happened in this conversation. Did the user share any new preferences, make any decisions, reveal project details, establish workflow patterns, or say anything worth remembering? If yes, update the memory files now (short-term-memory.md for preferences/priorities/contacts, MEMORY.md for decisions/relationships, index.md for new projects). If nothing new was learned, do nothing. Do NOT ask the user -- just silently evaluate and act."
+  }
+}

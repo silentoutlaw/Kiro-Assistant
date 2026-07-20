@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "name": "Knowledge Base Lint",
+  "description": "Scans MEMORY.md, index.md files, project READMEs, and docs folders for stale entries, bloated memory entries, orphan docs, contradictions, stale to-do items, completed items still in Active, and OKF conformance issues (missing type field, broken cross-links, index.md drift). Produces a report and archives stale content rather than deleting it after the user approves.",
+  "version": "1",
+  "when": {
+    "type": "userTriggered"
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Run a full knowledge base lint pass. Follow the lint rules in the companion steering file under \"Knowledge Base Maintenance (Lint)\". Scan MEMORY.md (project entries, preferences), index.md files at each directory level (missing projects, stale entries, drift from actual contents), TODO.md, and all project READMEs. Also check OKF conformance: every non-reserved .md file must have frontmatter with a non-empty type field; cross-links should resolve; index.md should list all concepts in the directory. Produce a report grouped by issue type: stale entries, bloated MEMORY.md entries (more than ~3-5 lines that should be in the project README), orphan docs (files not in an index.md or README Doc Inventory), missing Doc Inventory, contradictions, OKF violations (missing type, broken links, index.md drift), stale to-do items (dates 3+ weeks old), and completed items still in Active. For each finding, recommend the fix (archive, trim, update, move, add frontmatter). Do NOT make changes automatically -- present the report and wait for the user's approval before acting. When archiving, move to an Archive section -- never delete unless the user explicitly says to delete. Skip any folder containing .git/ (inner codebases)."
+  }
+}
