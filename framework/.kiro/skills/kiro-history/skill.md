@@ -1,3 +1,10 @@
+---
+name: kiro-history
+description: Extract and search Kiro conversation history from local storage — converts raw JSON execution records into clean, readable markdown transcripts. Use when the user says 'conversation history', 'chat history', 'past conversations', 'export history', 'what did we talk about', 'find that conversation', or 'search history for'.
+metadata:
+  kiro.version: "1.0.0"
+---
+
 # Kiro History Extractor
 
 Extract and search Kiro conversation history from local storage. Converts raw JSON execution records into clean, readable markdown transcripts.

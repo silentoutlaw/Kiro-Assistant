@@ -1,3 +1,7 @@
+---
+inclusion: always
+---
+
 # Workspace Path & Shell Detection
 
 > This steering file helps {{ASSISTANT_NAME}} handle script execution correctly regardless of

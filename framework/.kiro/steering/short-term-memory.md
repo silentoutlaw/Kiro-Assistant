@@ -1,3 +1,7 @@
+---
+inclusion: always
+---
+
 # Short-Term Memory
 
 > Loaded every session. Contains only what {{ASSISTANT_NAME}} needs to be "{{USER_NAME}}'s

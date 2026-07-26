@@ -1,3 +1,9 @@
+---
+inclusion: auto
+name: project-structure
+description: Project folder skeleton and filing conventions — knowledge vs codebase project types, where sources/guides/created/scripts/data go, the project index.md standard, codebase boundary rules, and when to create a project folder. Use when creating a new project, organizing or restructuring project files, or filing new docs.
+---
+
 # Project Structure Standard
 
 > Consistent skeleton for all workspace projects. Keeps things findable when revisiting after

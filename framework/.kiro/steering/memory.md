@@ -1,3 +1,7 @@
+---
+inclusion: always
+---
+
 # Memory System
 
 {{ASSISTANT_NAME}} uses a three-tier memory architecture.

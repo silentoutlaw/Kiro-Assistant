@@ -1,3 +1,7 @@
+---
+inclusion: always
+---
+
 # Tools Reference
 
 > Slim index of workspace tools. Full instructions live in each skill (`.kiro/skills/`) — Kiro

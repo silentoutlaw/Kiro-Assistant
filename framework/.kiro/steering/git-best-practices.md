@@ -1,3 +1,9 @@
+---
+inclusion: auto
+name: git-best-practices
+description: Git conventions for this workspace — conventional commit format, dated feature-branch naming (YYYYMMDD-Name), PR workflow, .gitignore rules, and commit/push safety. Use when committing, branching, pushing, opening pull requests, writing commit messages, or performing any git operation.
+---
+
 # Git Best Practices
 
 ## Commit Messages
